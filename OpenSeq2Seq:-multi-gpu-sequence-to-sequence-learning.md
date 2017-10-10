@@ -1,4 +1,3 @@
-# OpenSeq2Seq: multi-gpu sequence to sequence learning
 This is a research project, not an official NVIDIA product.
 
 # Getting started
