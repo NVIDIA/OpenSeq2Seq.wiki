@@ -1,5 +1,3 @@
-# Training German to English translation
-
 ## First, get the data:
 Download and execute [this script](https://github.com/google/seq2seq/blob/master/bin/data/wmt16_en_de.sh)
 
