@@ -1,4 +1,3 @@
-## Example run on toy data
 When you execute ```./create_toy_data.sh``` script, it will create the following toy data:
 
 * Source: random sequence of numbers
