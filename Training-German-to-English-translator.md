@@ -6,13 +6,13 @@ Edit the 'nmt.json' file and replace [WMT16_DATA_LOCATION] with correct data loc
 ## Run training
 Edit "num_gpus" section of nmt.json - set it to the number of GPUs you want to use.
 ```
-python run.py --config_file=example_configs/nmt.json --logdir=nmt --checkpoint_frequency=2000 --summary_frequency=50 --eval_frequency=1000
+python run.py --config_file=example_configs/nmt_one.json --logdir=nmt_one --checkpoint_frequency=2000 --summary_frequency=50 --eval_frequency=1000
 ```
-* If you are getting OOM exceptions try decreasing batch_size parameter in ```nmt.json```
+* If you are getting OOM exceptions try decreasing batch_size parameter in ```nmt_one.json```
 
 ## Run Inference
 ```
-python run.py --config_file=example_configs/nmt.json --logdir=nmt --mode=infer --inference_out=wmt_pred.txt
+python run.py --config_file=example_configs/nmt_one.json --logdir=nmt_one --mode=infer --inference_out=wmt_pred.txt
 ```
 
 Before we calculate the BLEU score, we must remove the BPE segmentations from the translated outputs.
