@@ -8,7 +8,7 @@ The task is to learn to reverse randomly generated sequences. You can test singl
 
 **Single GPU:**
 ```
-$ python run.py --config=example_configs/toy_data_config.json --mode=train --logdir=ModelAndLogFolder
+$ python run.py --config_file=example_configs/toy_data_config.json --mode=train --logdir=ModelAndLogFolder
 ```
 * You can monitor training progress with Tensorboard: ```tensorboard --logdir=ModelAndLogFolder```
 
@@ -24,7 +24,7 @@ The ```"batch_size"``` parameter specifies batch size *per GPU*. Hence, global (
 *example_configs/toy_data_config_2GPUs.json* shows how to use the multi-gpu case
 
 ```
-$ python run.py --config=example_configs/toy_data_config_2GPUs.json --mode=train --logdir=ModelAndLogFolder
+$ python run.py --config_file=example_configs/toy_data_config_2GPUs.json --mode=train --logdir=ModelAndLogFolder
 ```
 
 This will begin the training process and save the checkpoints to the ModelAndLogFolder directory
