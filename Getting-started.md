@@ -1,6 +1,6 @@
 ## Requirements
-* Python 3.6
-* Tensorflow r1.2 or r1.3 (with GPU support)
+* Python 2.7/3.6
+* Tensorflow r1.2 or later (with GPU support)
 * NLTK v3.2.3+
 
 ## Unit tests
