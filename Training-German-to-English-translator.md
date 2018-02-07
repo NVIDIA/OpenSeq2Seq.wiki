@@ -1,7 +1,8 @@
 ## Download the data:
-'''
+```
 $ get_wmt16_en_de.sh
-'''
+```
+
 Edit the 'nmt.json' file and replace [WMT16_DATA_LOCATION] with correct data location.
 
 ## Run training
