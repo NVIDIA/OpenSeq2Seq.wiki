@@ -12,7 +12,7 @@ $ python run.py --config_file=example_configs/toy_data_config.json --mode=train 
 ```
 * You can monitor training progress with Tensorboard: 
 ```
-$tensorboard --logdir=ModelAndLogFolder
+$ tensorboard --logdir=ModelAndLogFolder
 ```
 
 
