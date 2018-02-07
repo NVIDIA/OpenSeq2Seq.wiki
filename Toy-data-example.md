@@ -10,7 +10,8 @@ The task is to learn to reverse randomly generated sequences. You can test singl
 ```
 $ python run.py --config_file=example_configs/toy_data_config.json --mode=train --logdir=ModelAndLogFolder
 ```
-* You can monitor training progress with Tensorboard: ```tensorboard --logdir=ModelAndLogFolder```
+* You can monitor training progress with Tensorboard: 
+```tensorboard --logdir=ModelAndLogFolder```
 
 
 **Multi-GPU:**
