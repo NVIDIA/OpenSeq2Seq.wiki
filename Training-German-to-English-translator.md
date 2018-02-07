@@ -3,7 +3,7 @@
 $ get_wmt16_en_de.sh
 ```
 
-Edit the 'nmt.json' file and replace [WMT16_DATA_LOCATION] with correct data location.
+Edit the 'example_configs/nmt_one.json' file and replace [WMT16_DATA_LOCATION] with wmt16_en_dt folder full name.
 
 ## Run training
 Edit "num_gpus" section of nmt.json - set it to the number of GPUs you want to use.
